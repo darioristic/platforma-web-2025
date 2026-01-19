@@ -6,7 +6,7 @@ export const Footer = () => {
 
   return (
     <footer className="flex w-full items-center justify-center px-6 py-10">
-      <div className="text-base-soft flex w-full max-w-2xl flex-wrap-reverse items-center justify-between text-sm">
+      <div className="text-base-soft flex w-full max-w-[33.6rem] flex-wrap-reverse items-center justify-between text-sm">
         <p className="select-none">© {currentYear}</p>
         <nav className="-mr-3 flex gap-0.5">
           <TextLink

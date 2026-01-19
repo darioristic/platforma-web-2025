@@ -3,7 +3,7 @@ import Link from 'next/link'
 export const Nav = () => {
   return (
     <div className="flex w-full items-center justify-center px-6 pt-20">
-      <header className="w-full max-w-2xl">
+      <header className="w-full max-w-[33.6rem]">
         <h1 className="text-lg font-medium">
           <Link
             className="add-focus-text"

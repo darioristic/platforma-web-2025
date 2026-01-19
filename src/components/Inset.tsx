@@ -15,7 +15,7 @@ export const Inset = ({
 }: InsetProps) => (
   <div
     className={cn(
-      'mx-auto w-full max-w-2xl',
+      'mx-auto w-full max-w-[33.6rem]',
       { 'format-text': format, 'bg-green-200': visualize },
       className,
     )}
